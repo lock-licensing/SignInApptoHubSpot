@@ -35,7 +35,7 @@
  */
 
 const SIGNINAPP_BASE_URL = 'https://backend.signinapp.com/client-api/v1';
-const MARKETING_QUESTION_LABEL = 'Would you like to recieve marketing emails';
+const MARKETING_QUESTION_LABEL = 'Stay in the loop! Get invites to events, new studio launches, availability, shoots and what’s happening at ColourWorks.';
 
 export default {
   // Runs on the schedule defined in wrangler.toml's [triggers] crons
@@ -132,7 +132,7 @@ function findAdditionalField(visitor, keyword) {
 
 function isYes(value) {
   if (typeof value === 'boolean') return value;
-  if (typeof value === 'string') return value.trim().toLowerCase() === 'yes';
+  if (typeof value === 'string') return value.trim().toLowerCase() === 'yes, keep me in the loop by email';
   return false;
 }
 
